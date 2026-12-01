@@ -1,3 +1,7 @@
 /target
 **/*.rs.bk
 .DS_Store
+
+.secrets.baseline
+docs/codebase-notes.md
+docs/superpowers/
